@@ -1,0 +1,312 @@
+/* 🌸 PAGE BACKGROUND */
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  padding: 16px;
+  box-sizing: border-box;
+
+  background: linear-gradient(-45deg, #ff6a88, #ff99ac, #c774e8, #6a82fb);
+  background-size: 400% 400%;
+  animation: romanticFlow 12s ease infinite;
+}
+
+@keyframes romanticFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 🌸 CARD */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+
+  width: 100%;
+  max-width: 420px;
+  padding: 28px 22px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* ================= PHOTO ================= */
+
+/* frame */
+.photo-frame {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  border-radius: 18px;
+  margin: 14px 0;
+  position: relative;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* romantic transition synced with 1s interval */
+.romantic-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  animation: fadeZoom 1s ease-in-out;
+  transition: opacity 0.7s ease-in-out;
+}
+
+/* fade + zoom cinematic */
+@keyframes fadeZoom {
+  0% {
+    transform: scale(1.05);
+    opacity: 0;
+    filter: blur(6px);
+  }
+  60% {
+    opacity: 1;
+    filter: blur(0);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ================= TEXT ================= */
+
+.soft {
+  opacity: 0.92;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.question {
+  font-size: 1.15rem;
+  margin-bottom: 18px;
+}
+
+.love-text {
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* ================= BUTTONS ================= */
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* YES */
+.yes {
+  background: #ffffff;
+  color: #ff4d6d;
+  font-weight: 600;
+}
+
+.yes:hover {
+  transform: scale(1.07);
+}
+
+/* NO */
+.buttons {
+  position: relative;
+  width: 100%;
+  height: 70px;
+  margin-top: 6px;
+}
+
+.no {
+  position: absolute;
+  left: 60%;
+  background: #222;
+  color: #fff;
+}
+
+/* ================= FINAL SCREEN ================= */
+
+.final {
+  min-height: 420px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* bottom-center back button */
+.back {
+  margin-top: 24px;
+  width: 100%;
+  max-width: 260px;
+
+  background: rgba(255, 255, 255, 0.95);
+  color: #ff4d6d;
+  font-weight: 600;
+
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.back:hover {
+  transform: scale(1.05);
+  background: #ffffff;
+}
+
+/* ================= FLOATING HEARTS ================= */
+
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp linear;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 480px) {
+  .card {
+    padding: 22px 16px;
+    border-radius: 20px;
+  }
+
+  .photo-frame {
+    height: 200px;
+  }
+
+  .love-text {
+    font-size: 0.95rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 11px 18px;
+  }
+}
+.photo-frame {
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  border-radius: 18px;
+  margin: 14px 0;
+  position: relative;
+}
+
+.romantic-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  animation: fadeZoom 1s ease-in-out;
+}
+
+@keyframes fadeZoom {
+  0% {
+    opacity: 0;
+    transform: scale(1.06);
+    filter: blur(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+}
+
+/* 🌸 Headings (romantic cursive) */
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.4rem;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+
+  /* soft glow */
+  text-shadow: 0 4px 18px rgba(255, 255, 255, 0.35);
+}
+
+/* 💌 Soft paragraph text */
+.soft,
+.love-text {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.95);
+
+  /* subtle romantic fade */
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ✨ Special highlighted line */
+.sign {
+  display: block;
+  margin-top: 12px;
+
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+
+  color: #fff;
+  text-shadow: 0 6px 20px rgba(255, 182, 193, 0.6);
+}
+
+.petal {
+  position: fixed;
+  bottom: -20px;
+  font-size: 22px;
+  animation: fall linear;
+}
+
+@keyframes fall {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+.typing {
+  white-space: pre-line; /* ⭐ IMPORTANT */
+}
+.music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #ff4d6d;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  z-index: 999;
+}
